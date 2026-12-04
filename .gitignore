@@ -9,3 +9,4 @@ webapp.pid
 .playwright-mcp/
 .DS_Store
 .vercel/
+vercel_static/

@@ -55,3 +55,17 @@ git ls-files | grep -E '^\.env$|^data/' && echo "СТОП: секреты в и�
 
 ## 3. Что нельзя делать
 Не публикуйте `.env`, `data/radar.sqlite3`, персональные данные и закрытые заявки. Не обещайте «бесплатный тариф навсегда» без проверки лимитов Vercel/БД.
+
+## 4. Статический снимок для Vercel (read-only)
+```sh
+python3 static_export.py --data data --out vercel_static
+npx vercel login
+npx vercel deploy vercel_static --prod
+```
+`vercel_static/` — артефакт сборки, в git не входит. Панель read-only: без смены статусов, вебхука и запуска обхода.
+
+Если `vercel login` падает с `Unexpected token '<'`, значит сеть/провайдер отдаёт 403 на `vercel.com` и `api.vercel.com`. Проверка:
+```sh
+curl -s -o /dev/null -w '%{http_code}\n' https://api.vercel.com
+```
+При 403 задеплойте с другой сети/машины или через GitHub-интеграцию: vercel.com → Add New Project → импорт `levatavin4-collab/medloop-lead-radar` (для статики укажите Output Directory = `vercel_static`).
