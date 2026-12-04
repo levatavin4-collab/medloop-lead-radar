@@ -1,0 +1,99 @@
+test_bad_json (test_intake.IntakeTests.test_bad_json) ... ok
+test_bad_signature (test_intake.IntakeTests.test_bad_signature) ... ok
+test_created_and_updated (test_intake.IntakeTests.test_created_and_updated) ... ok
+test_minimization (test_intake.IntakeTests.test_minimization) ... ok
+test_missing_fields (test_intake.IntakeTests.test_missing_fields) ... ok
+test_no_secret_path (test_intake.IntakeTests.test_no_secret_path) ... ok
+test_replay (test_intake.IntakeTests.test_replay) ... ok
+test_sign_verify (test_intake.IntakeTests.test_sign_verify) ... ok
+test_skew (test_intake.IntakeTests.test_skew) ... ok
+test_article (test_radar.RadarTests.test_article) ... ok
+test_brave (test_radar.RadarTests.test_brave) ... ok
+test_budget (test_radar.RadarTests.test_budget) ... 2026-12-04T13:07:42+00:00 | новых 29 | успешных запросов 1 | ошибок 0 | уведомлений 0
+WEB: дневной лимит поисковых запросов достигнут
+2026-12-04T13:07:42+00:00 | новых 0 | успешных запросов 0 | ошибок 0 | уведомлений 0
+ok
+test_canonical (test_radar.RadarTests.test_canonical) ... ok
+test_catalog (test_radar.RadarTests.test_catalog) ... ok
+test_catalog_doctor (test_radar.RadarTests.test_catalog_doctor) ... ok
+test_catalog_generic_page (test_radar.RadarTests.test_catalog_generic_page) ... ok
+test_catalog_unquoted (test_radar.RadarTests.test_catalog_unquoted) ... ok
+test_config_coverage (test_radar.RadarTests.test_config_coverage) ... ok
+test_csv_safety (test_radar.RadarTests.test_csv_safety) ... ok
+test_cycle_partial (test_radar.RadarTests.test_cycle_partial) ... HH: HTTP 403
+2026-12-04T13:07:42+00:00 | новых 30 | успешных запросов 1 | ошибок 1 | уведомлений 0
+ok
+test_dedup (test_radar.RadarTests.test_dedup) ... ok
+test_export (test_radar.RadarTests.test_export) ... ok
+test_hh (test_radar.RadarTests.test_hh) ... ok
+test_hot (test_radar.RadarTests.test_hot) ... ok
+test_migration (test_radar.RadarTests.test_migration) ... ok
+test_multiple_companies_one_url (test_radar.RadarTests.test_multiple_companies_one_url) ... ok
+test_new_competitor_intent (test_radar.RadarTests.test_new_competitor_intent) ... ok
+test_nonmedical (test_radar.RadarTests.test_nonmedical) ... ok
+test_notify (test_radar.RadarTests.test_notify) ... ok
+test_notify_failure (test_radar.RadarTests.test_notify_failure) ... Telegram: RuntimeError; уведомление оставлено в очереди
+ok
+test_old_date (test_radar.RadarTests.test_old_date) ... ok
+test_patient (test_radar.RadarTests.test_patient) ... ok
+test_patient_search (test_radar.RadarTests.test_patient_search) ... ok
+test_refresh_old (test_radar.RadarTests.test_refresh_old) ... ok
+test_relative_age (test_radar.RadarTests.test_relative_age) ... ok
+test_salon (test_radar.RadarTests.test_salon) ... ok
+test_seed_count_and_repeat (test_radar.RadarTests.test_seed_count_and_repeat) ... ok
+test_seven_services (test_radar.RadarTests.test_seven_services) ... ok
+test_status_preservation (test_radar.RadarTests.test_status_preservation) ... ok
+test_unknown_date (test_radar.RadarTests.test_unknown_date) ... ok
+test_unknown_org (test_radar.RadarTests.test_unknown_org) ... ok
+test_url_safety (test_radar.RadarTests.test_url_safety) ... ok
+test_vacancy (test_radar.RadarTests.test_vacancy) ... ok
+test_vendor (test_radar.RadarTests.test_vendor) ... ok
+test_vendor_case (test_radar.RadarTests.test_vendor_case) ... ok
+test_vendor_generic (test_radar.RadarTests.test_vendor_generic) ... ok
+test_vet (test_radar.RadarTests.test_vet) ... ok
+test_contact_ok (test_social.SocialTests.test_contact_ok) ... ok
+test_no_med (test_social.SocialTests.test_no_med) ... ok
+test_page_limit (test_social.SocialTests.test_page_limit) ... ok
+test_patient (test_social.SocialTests.test_patient) ... ok
+test_phones (test_social.SocialTests.test_phones) ... ok
+test_qualified (test_social.SocialTests.test_qualified) ... ok
+test_robots (test_social.SocialTests.test_robots) ... ok
+test_scrub (test_social.SocialTests.test_scrub) ... ok
+test_telegram_scope (test_social.SocialTests.test_telegram_scope) ... ok
+test_threads_pages (test_social.SocialTests.test_threads_pages) ... ok
+test_vk (test_social.SocialTests.test_vk) ... ok
+test_youtube_pages_replies (test_social.SocialTests.test_youtube_pages_replies) ... ok
+test_catalog (test_sources.SourceTests.test_catalog) ... ok
+test_insecure_url_skipped (test_sources.SourceTests.test_insecure_url_skipped) ... ok
+test_parse_atom (test_sources.SourceTests.test_parse_atom) ... ok
+test_parse_rss (test_sources.SourceTests.test_parse_rss) ... ok
+test_run_adds_and_dedups (test_sources.SourceTests.test_run_adds_and_dedups) ... ok
+test_run_failure_reported (test_sources.SourceTests.test_run_failure_reported) ... ok
+test_run_skipped (test_sources.SourceTests.test_run_skipped) ... ok
+test_youtube_rss (test_sources.SourceTests.test_youtube_rss) ... ok
+test_dashboard (test_webapp.WebAppTests.test_dashboard) ... WEB 127.0.0.1 "GET / HTTP/1.1" 200 -
+ok
+test_download (test_webapp.WebAppTests.test_download) ... WEB 127.0.0.1 "GET /download/leads.csv HTTP/1.1" 200 -
+WEB 127.0.0.1 "GET /download/../radar.py HTTP/1.1" 404 -
+ok
+test_health (test_webapp.WebAppTests.test_health) ... WEB 127.0.0.1 "GET /health HTTP/1.1" 200 -
+ok
+test_leads_api (test_webapp.WebAppTests.test_leads_api) ... WEB 127.0.0.1 "GET /api/leads?min_score=55 HTTP/1.1" 200 -
+ok
+test_stats (test_webapp.WebAppTests.test_stats) ... WEB 127.0.0.1 "GET /api/stats HTTP/1.1" 200 -
+ok
+test_status_requires_token (test_webapp.WebAppTests.test_status_requires_token) ... WEB 127.0.0.1 "POST /api/status HTTP/1.1" 401 -
+WEB 127.0.0.1 "POST /api/status HTTP/1.1" 200 -
+ok
+test_status_update (test_webapp.WebAppTests.test_status_update) ... WEB 127.0.0.1 "POST /api/status HTTP/1.1" 200 -
+ok
+test_webhook_disabled (test_webapp.WebAppTests.test_webhook_disabled) ... WEB 127.0.0.1 "POST /webhook/lead HTTP/1.1" 503 -
+ok
+test_webhook_replay (test_webapp.WebAppTests.test_webhook_replay) ... WEB 127.0.0.1 "POST /webhook/lead HTTP/1.1" 201 -
+WEB 127.0.0.1 "POST /webhook/lead HTTP/1.1" 401 -
+ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 3.224s
+
+OK

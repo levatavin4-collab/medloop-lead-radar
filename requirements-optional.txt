@@ -1,0 +1,8 @@
+# Optional only. The app runs on the Python standard library.
+# Install these to improve parsing speed/robustness:
+#   pip install -r requirements-optional.txt
+feedparser>=6.0
+trafilatura>=1.8
+selectolax>=0.3
+lxml>=5.0
+dateparser>=1.2

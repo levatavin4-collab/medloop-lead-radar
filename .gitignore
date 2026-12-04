@@ -1,0 +1,11 @@
+.env
+data/
+demo_data/
+preview/
+__pycache__/
+*.pyc
+webapp.log
+webapp.pid
+.playwright-mcp/
+.DS_Store
+.vercel/
